@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-03-18T22:22:29.844100",
+  "system": {
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "processor": "arm",
+    "python_version": "3.11.15",
+    "torch_version": "2.10.0",
+    "cpu_count": 12
+  },
+  "model_path": "yolo11n.pt",
+  "target_fps": 15.0,
+  "results": [
+    {
+      "imgsz": 320,
+      "fps": 72.93,
+      "ms_per_frame": 13.71,
+      "n_runs": 30,
+      "n_warmup": 5,
+      "meets_target": true
+    },
+    {
+      "imgsz": 416,
+      "fps": 48.4,
+      "ms_per_frame": 20.66,
+      "n_runs": 30,
+      "n_warmup": 5,
+      "meets_target": true
+    },
+    {
+      "imgsz": 640,
+      "fps": 26.6,
+      "ms_per_frame": 37.59,
+      "n_runs": 30,
+      "n_warmup": 5,
+      "meets_target": true
+    }
+  ],
+  "recommendation": "Use imgsz=640 \u2014 26.6 FPS meets 15.0 FPS target",
+  "onnx_needed": false
+}
