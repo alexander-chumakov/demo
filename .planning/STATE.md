@@ -10,27 +10,27 @@ See: .planning/PROJECT.md (updated 2026-03-18)
 ## Current Position
 
 Phase: 1 of 5 (Foundation)
-Plan: 0 of TBD in current phase
-Status: Ready to plan
-Last activity: 2026-03-18 — Roadmap created, phases derived from requirements
+Plan: 1 of TBD in current phase
+Status: In progress
+Last activity: 2026-03-18 — Completed 01-01: project scaffold and CPU environment
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [█░░░░░░░░░] 5%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 0
-- Average duration: —
-- Total execution time: —
+- Total plans completed: 1
+- Average duration: 3 min
+- Total execution time: 3 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| - | - | - | - |
+| 01-foundation | 1 | 3 min | 3 min |
 
 **Recent Trend:**
-- Last 5 plans: —
+- Last 5 plans: 3 min
 - Trend: —
 
 *Updated after each plan completion*
@@ -45,6 +45,8 @@ Recent decisions affecting current work:
 - Fine-tune instead of training from scratch (speed + data efficiency)
 - CPU-only inference (no GPU available for production)
 - Detection + tracking + counting line pipeline (standard, reliable approach)
+- CPU-only torch installed before ultralytics to prevent CUDA variant being pulled as dependency (01-01)
+- Python 3.11 installed via Homebrew (system only had 3.13); venv at .venv uses python3.11 (01-01)
 
 ### Pending Todos
 
@@ -59,5 +61,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-03-18
-Stopped at: Roadmap created — ready to plan Phase 1
+Stopped at: Completed 01-01-PLAN.md — project scaffold and CPU environment ready
 Resume file: None
