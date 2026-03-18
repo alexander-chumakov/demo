@@ -28,7 +28,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   1. Running `python -m pytest` from project root passes with at least one smoke test
   2. YOLO11n loads and runs inference on a test image without errors
   3. FPS benchmark result on target hardware is recorded and a decision on inference resolution (320/416/640) and ONNX export need is documented
-**Plans**: TBD
+**Plans**: 3 plans
+
+Plans:
+- [ ] 01-01-PLAN.md — Project scaffold: structure, dependencies (CPU torch), config, Dockerfile, src stubs
+- [ ] 01-02-PLAN.md — Smoke tests and FPS benchmark script (tests/conftest.py, tests/test_smoke.py, scripts/benchmark.py)
+- [ ] 01-03-PLAN.md — Run benchmark on target hardware, record resolution decision in STATE.md
 
 ### Phase 2: Data and Model
 **Goal**: Fine-tuned YOLO11n model reliably detects overhead pedestrians before any tracking or counting logic is built
@@ -79,7 +84,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 0/3 | Not started | - |
 | 2. Data and Model | 0/TBD | Not started | - |
 | 3. Detection and Tracking Pipeline | 0/TBD | Not started | - |
 | 4. Counting Logic and Accuracy | 0/TBD | Not started | - |
