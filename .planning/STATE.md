@@ -12,7 +12,7 @@ See: .planning/PROJECT.md (updated 2026-03-18)
 Phase: 1 of 5 (Foundation)
 Plan: 2 of 3 in current phase
 Status: In progress
-Last activity: 2026-03-18 — Completed 01-02: pytest smoke tests and FPS benchmark script
+Last activity: 2026-03-18 — Completed 01-03: FPS benchmark run on target hardware (imgsz=640 recommended at 26.6 FPS)
 
 Progress: [██░░░░░░░░] 10%
 
@@ -50,6 +50,9 @@ Recent decisions affecting current work:
 - Session-scoped pytest fixture avoids re-loading model per test; local model path tried first (01-02)
 - benchmark.py writes benchmark_results.json to project root; onnx_needed flag in JSON drives Phase 3 decisions (01-02)
 - 15 FPS target threshold in benchmark.py matches RESEARCH.md requirement (01-02)
+- Phase 1 benchmark: Apple arm (12 cores) — 320px: 72.93 FPS, 416px: 48.40 FPS, 640px: 26.60 FPS
+  Recommended resolution: imgsz=640 (26.60 FPS on PyTorch CPU, meets 15 FPS target)
+  ONNX needed: no — all resolutions meet the 15 FPS target (01-03)
 
 ### Pending Todos
 
@@ -57,7 +60,8 @@ None yet.
 
 ### Blockers/Concerns
 
-- **Phase 1**: Must benchmark CPU inference FPS on actual target hardware before writing any application code — cannot be estimated
+- ~~**Phase 1**: Must benchmark CPU inference FPS on actual target hardware before writing any application code — cannot be estimated~~
+  RESOLVED: 2026-03-18 — see benchmark_results.json (imgsz=640: 26.60 FPS; onnx_needed=false)
 - **Phase 2**: Overhead pedestrian dataset availability (PETS2009, UCF-QNRF) needs verification before planning; research flagged this as needing phase research
 - **Phase 2**: Fine-tuning dataset must include overhead camera angle frames — street-level data (COCO, CrowdHuman) may be insufficient alone
 
