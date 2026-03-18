@@ -10,28 +10,28 @@ See: .planning/PROJECT.md (updated 2026-03-18)
 ## Current Position
 
 Phase: 1 of 5 (Foundation)
-Plan: 1 of TBD in current phase
+Plan: 2 of 3 in current phase
 Status: In progress
-Last activity: 2026-03-18 — Completed 01-01: project scaffold and CPU environment
+Last activity: 2026-03-18 — Completed 01-02: pytest smoke tests and FPS benchmark script
 
-Progress: [█░░░░░░░░░] 5%
+Progress: [██░░░░░░░░] 10%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
-- Average duration: 3 min
-- Total execution time: 3 min
+- Total plans completed: 2
+- Average duration: 3.5 min
+- Total execution time: 7 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-foundation | 1 | 3 min | 3 min |
+| 01-foundation | 2 | 7 min | 3.5 min |
 
 **Recent Trend:**
-- Last 5 plans: 3 min
-- Trend: —
+- Last 5 plans: 3 min, 4 min
+- Trend: stable
 
 *Updated after each plan completion*
 
@@ -47,6 +47,9 @@ Recent decisions affecting current work:
 - Detection + tracking + counting line pipeline (standard, reliable approach)
 - CPU-only torch installed before ultralytics to prevent CUDA variant being pulled as dependency (01-01)
 - Python 3.11 installed via Homebrew (system only had 3.13); venv at .venv uses python3.11 (01-01)
+- Session-scoped pytest fixture avoids re-loading model per test; local model path tried first (01-02)
+- benchmark.py writes benchmark_results.json to project root; onnx_needed flag in JSON drives Phase 3 decisions (01-02)
+- 15 FPS target threshold in benchmark.py matches RESEARCH.md requirement (01-02)
 
 ### Pending Todos
 
@@ -61,5 +64,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-03-18
-Stopped at: Completed 01-01-PLAN.md — project scaffold and CPU environment ready
+Stopped at: Completed 01-02-PLAN.md — pytest smoke tests and FPS benchmark script ready
 Resume file: None
