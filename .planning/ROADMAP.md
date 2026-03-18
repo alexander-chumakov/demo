@@ -12,7 +12,7 @@ Build a CPU-only people counting system in five phases that follow the strict de
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation** - Project scaffolding, dependencies pinned, YOLO11n baseline inference confirmed on target hardware with FPS benchmark
+- [x] **Phase 1: Foundation** - Project scaffolding, dependencies pinned, YOLO11n baseline inference confirmed on target hardware with FPS benchmark (completed 2026-03-18)
 - [ ] **Phase 2: Data and Model** - Public pedestrian dataset prepared and fine-tuned YOLO11n model validated for overhead detection
 - [ ] **Phase 3: Detection and Tracking Pipeline** - Live video capture, person detection, ByteTrack ID assignment, and visualization running end-to-end
 - [ ] **Phase 4: Counting Logic and Accuracy** - Counting line crossing with direction, track lifecycle management, and accuracy validated against ground truth
@@ -84,7 +84,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 1/3 | In Progress|  |
+| 1. Foundation | 3/3 | Complete   | 2026-03-18 |
 | 2. Data and Model | 0/TBD | Not started | - |
 | 3. Detection and Tracking Pipeline | 0/TBD | Not started | - |
 | 4. Counting Logic and Accuracy | 0/TBD | Not started | - |
