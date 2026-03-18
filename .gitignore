@@ -1,0 +1,24 @@
+# Model weights and datasets
+models/
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Ultralytics cache and runs
+runs/
+.ultralytics/
+
+# Benchmark output
+benchmark_results.json
+
+# Environment
+.env
+*.log

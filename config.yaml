@@ -1,0 +1,19 @@
+camera:
+  url: "0"  # webcam index or RTSP URL
+
+model:
+  path: "models/yolo11n.pt"
+  confidence: 0.25
+  iou: 0.45
+
+counting_line:
+  # Normalized coordinates (0.0–1.0) relative to frame dimensions
+  x1: 0.0
+  y1: 0.5
+  x2: 1.0
+  y2: 0.5
+  direction: "vertical"  # axis perpendicular to line
+
+inference:
+  imgsz: 640  # Updated after Phase 1 benchmark
+  device: "cpu"
